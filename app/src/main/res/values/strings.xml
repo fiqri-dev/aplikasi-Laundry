@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Aplikasi -->
+    <string name="app_name">Fiqri Laundry App</string>
+
+    <!-- Banner -->
+    <string name="banner">Banner</string>
+
+    <string name="input_pesanan_laundry">Input Pesanan Laundry</string>
+    <string name="cepatan_bersih_terpercaya">Cepat, Bersih, Terpercaya</string>
+
+    <string name="data_pelanggan">Data Pelanggan</string>
+    <string name="nama_pelanggan">Nama Pelanggan</string>
+    <string name="berat_kg">Berat (kg)</string>
+
+    <string name="jenis_layanan">Jenis Layanan</string>
+    <string name="cuci_kering">Cuci + Kering</string>
+    <string name="cuci_setrika">Cuci + Setrika</string>
+    <string name="express">Express (24 Jam)</string>
+
+    <string name="layanan_tambahan">Layanan Tambahan</string>
+    <string name="antar_jemput">🚗 Antar Jemput</string>
+    <string name="parfum_premium">🌸 Parfum Premium</string>
+    <string name="lipat_rapi">👔 Lipat Rapi</string>
+
+    <string name="jadwal_selesai">Jadwal Selesai</string>
+    <string name="jam_selesai">Jam Selesai</string>
+
+    <string name="simpan_pesanan">Simpan Pesanan</string>
+
+    <string name="ringkasan_pesanan">Ringkasan Pesanan</string>
+    <string name="hasil_pesanan">Data pesanan akan tampil di sini setelah Anda menyimpan.</string>
+
+    <string name="error_nama">Nama harus diisi</string>
+    <string name="error_berat">Berat harus diisi</string>
+    <string name="error_antar_jemput">⚠️ Pilih jenis layanan terlebih dahulu</string>
+
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Color Palette -->
+
+    <!-- Primary Colors - Modern Blue -->
+    <color name="md_primary">#2563EB</color>
+    <color name="md_primary_dark">#1E40AF</color>
+    <color name="md_primary_light">#60A5FA</color>
+    <color name="md_primary_container">#DBEAFE</color>
+    <color name="md_accent">#FF4081</color>
+
+    <!-- Secondary Colors - Purple Accent -->
+    <color name="md_secondary">#7C3AED</color>
+    <color name="md_secondary_dark">#5B21B6</color>
+    <color name="md_secondary_light">#A78BFA</color>
+
+    <!-- Tertiary Colors - Teal -->
+    <color name="md_tertiary">#14B8A6</color>
+    <color name="md_tertiary_dark">#0F766E</color>
+    <color name="md_tertiary_light">#5EEAD4</color>
+
+    <!-- Background Colors -->
+    <color name="md_background">#F8FAFC</color>
+    <color name="md_background_dark">#0F172A</color>
+    <color name="md_surface">#FFFFFF</color>
+    <color name="md_surface_variant">#F1F5F9</color>
+
+    <!-- Text Colors -->
+    <color name="md_text_primary">#1E293B</color>
+    <color name="md_text_secondary">#64748B</color>
+    <color name="md_text_tertiary">#94A3B8</color>
+    <color name="md_text_on_primary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="md_success">#10B981</color>
+    <color name="md_warning">#F59E0B</color>
+    <color name="md_error">#EF4444</color>
+    <color name="md_info">#3B82F6</color>
+
+    <!-- Border & Divider -->
+    <color name="md_border">#E2E8F0</color>
+    <color name="md_divider">#CBD5E1</color>
+
+    <!-- Overlay -->
+    <color name="md_overlay">#80000000</color>
+    <color name="md_scrim">#4D000000</color>
+
+    <!-- Additional UI Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#E2E8F0</color>
+    <color name="ripple_color">#1A2563EB</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#2563EB</color>
+    <color name="gradient_end">#7C3AED</color>
+
+    <!-- Custom Colors -->
+    <color name="error_red">#EF4444</color>
+    <color name="white">#FFFFFF</color>
+</resources>
